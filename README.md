@@ -14,7 +14,7 @@ Systems & AI tooling builder focused on local-first agent memory, deterministic 
 ## Featured Work
 
 **local-recall-mcp** — Local-first, zero-GPU memory MCP server with hybrid BM25×2 + Poincaré cosine retrieval and 2-layer anti-hallucination gate.  
-→ https://github.com/opera-barbie/local-recall-mcp (private)  
+→ https://github.com/opera-barbie/local-recall-mcp  
 **Metrics:** Recall@3 0.775 · MRR 0.783 · nDCG@3 0.719 · 0 GPU
 
 ---
